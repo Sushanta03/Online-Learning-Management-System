@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'sushanta03/lms-app'
+        DOCKER_IMAGE = 'sushzmah/lms-app'
     }
 
     stages {
