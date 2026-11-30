@@ -45,5 +45,15 @@ pipeline {
                 }
             }
         }
+            stage('Deploy to App Servers') {
+            steps {
+                sh '''
+                    ANSIBLE_HOST_KEY_CHECKING=False ansible-playbook \
+                    -i /var/lib/jenkins/ansible-lms/inventory \
+                    /var/lib/jenkins/ansible-lms/deploy_lms.yml
+                '''
+            }
+        }
     }
+
 }
